@@ -1,0 +1,13 @@
+*.bak
+*.swp
+*.tmp
+*~
+.env
+.env.*
+*.pem
+*.key
+.bash_history
+.ssh/
+backups/
+rice-backup*/
+*.log
