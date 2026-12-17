@@ -1,0 +1,5 @@
+dash-to-dock@micxgx.gmail.com
+blur-my-shell@aunetx
+Vitals@CoreCoding.com
+user-theme@gnome-shell-extensions.gcampax.github.com
+openbar@neuromorph

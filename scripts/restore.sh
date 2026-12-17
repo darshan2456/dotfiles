@@ -15,6 +15,7 @@ load wm /org/gnome/desktop/wm/preferences/
 load dock /org/gnome/shell/extensions/dash-to-dock/
 load vitals /org/gnome/shell/extensions/vitals/
 load blur-my-shell /org/gnome/shell/extensions/blur-my-shell/
+load openbar /org/gnome/shell/extensions/openbar/
 
 # Restore wallpaper
 # Wallpaper paths are machine-specific.
